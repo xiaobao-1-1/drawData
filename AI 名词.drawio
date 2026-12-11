@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="3TN7CXqwgkvYuV-xe-eT">
+    <mxGraphModel dx="1252" dy="1067" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jFrc8d68zrGq4b55F9fs-1" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Agent&lt;div&gt;能自主规划和调用工具、直至解决用户问题的程序&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="140" x="110" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-2" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="LLM大模型" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-3" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Context&lt;div&gt;大模型每次处理任务时接收到的信息总和&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="170" x="290" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-5" edge="1" parent="1" source="jFrc8d68zrGq4b55F9fs-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="jFrc8d68zrGq4b55F9fs-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-4" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="token" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-11" edge="1" parent="1" source="jFrc8d68zrGq4b55F9fs-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="jFrc8d68zrGq4b55F9fs-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-10" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Context window&lt;div&gt;&lt;div&gt;大模型的Context最多能够存储的Token&lt;/div&gt;&lt;div&gt;重&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="530" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-12" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Prompt&lt;div&gt;用户或系统当前给大模型下达的具体指令或问题&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="300" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-15" edge="1" parent="1" source="jFrc8d68zrGq4b55F9fs-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="jFrc8d68zrGq4b55F9fs-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-13" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="User Prompt" vertex="1">
+          <mxGeometry height="60" width="120" x="535" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-16" edge="1" parent="1" source="jFrc8d68zrGq4b55F9fs-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="jFrc8d68zrGq4b55F9fs-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-14" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="System Prompt&lt;div&gt;配置人设与规则&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="545" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-17" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Tool&lt;div&gt;大模型用来感知和影响外部环境的函数&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-18" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="MCP&lt;div&gt;统一了工具接入格式的标准协议&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-19" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Skill&lt;div&gt;给Agent看的说明文档&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="jFrc8d68zrGq4b55F9fs-21" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="RAG" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
